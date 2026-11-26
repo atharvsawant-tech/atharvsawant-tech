@@ -17,7 +17,7 @@ I'm an Electronics Engineering student interested in developing real-world proje
 - Mobile App Development
 
 ### 📫 Connect With Me
-- LinkedIn: [Your LinkedIn Profile](www.linkedin.com/in/athrvsawant07)
+- LinkedIn: www.linkedin.com/in/athrvsawant07
 - Email: sawantatharva2112@gmail.com
 
 ⭐ Always learning and building new things!

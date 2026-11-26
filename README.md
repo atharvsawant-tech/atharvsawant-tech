@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Atharv 👋
 
-<!--
-**atharvsawant-tech/atharvsawant-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Embedded Systems & IoT Developer
 
-Here are some ideas to get you started:
+I'm an Electronics Engineering student interested in developing real-world projects using embedded systems, IoT, and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- C / C++ | Python | Dart
+- Arduino | ESP32 | Raspberry Pi
+- Flutter | Firebase
+- HTML | CSS | JavaScript
+
+### 🚀 Interests
+- Embedded Systems
+- Internet of Things (IoT)
+- Smart Automation
+- Mobile App Development
+
+### 📫 Connect With Me
+- LinkedIn: [Your LinkedIn Profile](www.linkedin.com/in/athrvsawant07)
+- Email: sawantatharva2112@gmail.com
+
+⭐ Always learning and building new things!
